@@ -1,25 +1,74 @@
-# 💫 About Me:
-Software Engineer passionate about building scalable backend systems, real-time applications, and AI-powered products.
-
-I enjoy taking ideas from architecture to production—designing reliable APIs, distributed systems, and intuitive user experiences. My work spans React, Node.js, Java, Python, MongoDB, Redis, WebRTC, REST APIs, Docker, and cloud platforms, with experience integrating LLMs and computer vision into real-world applications.
-
-I've contributed to open source through GSoC's MusicBlocks organization, built production-ready projects ranging from AI interview platforms to real-time video infrastructure, and currently work as a Full-Stack Developer Intern building scalable MERN applications.
-
-Always learning, shipping, and improving through Data Structures & Algorithms, system design, and modern software engineering.
-
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ashutosh-patidar-04073b348) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ashuptdr4@gmail.com) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Airbnb](https://img.shields.io/badge/Airbnb-%23ff5a5f.svg?style=for-the-badge&logo=Airbnb&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Ashu-213&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Ashu-213&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashu-213&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=Ashu-213&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+ 
+![header](https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,50:541388,100:0d0221&height=160&text=ASHUTOSH%20PATIDAR&fontSize=46&fontColor=00f0ff&desc=SOFTWARE%20ENGINEER%20%2F%2F%20NIGHT%20CITY%20BUILD&descAlignY=75&animation=twinkling)
+ 
+![boot](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&pause=800&color=39FF14&background=0D0221&center=true&vCenter=true&width=700&height=50&lines=%3E+booting+ashu.sys+...;%3E+loading+backend+%2B+realtime+%2B+AI+modules;%3E+access+granted.+run+a+command+below)
+ 
+</div>
+ 
+## `>_ TERMINAL`
+**Click a command to run it.**
+ 
+<details>
+<summary><code>ashu@nightcity:~$ whoami</code></summary>
+ 
+```yaml
+name: Ashutosh Patidar
+role: Software Engineer
+current: Full-Stack Developer Intern (MERN)
+focus: [scalable backends, real-time apps, AI products]
+grinding: [DSA, system design]
+```
+</details>
+ 
+<details>
+<summary><code>ashu@nightcity:~$ skills --list</code></summary>
+<br>
+ 
+![skills](https://skillicons.dev/icons?i=cpp,java,python,js,react,nodejs,fastapi,flask&theme=dark)
+ 
+![skills](https://skillicons.dev/icons?i=mongodb,mysql,redis,firebase,aws,docker,cloudflare,git&theme=dark)
+</details>
+ 
+<details>
+<summary><code>ashu@nightcity:~$ ls ./missions</code></summary>
+ 
+```diff
++ [DONE]   AI interview platform
++ [DONE]   Real-time video infrastructure
++ [DONE]   Open source @ MusicBlocks (GSoC organization)
+! [ACTIVE] Scalable MERN applications (internship)
+```
+</details>
+ 
+<details>
+<summary><code>ashu@nightcity:~$ connect --me</code></summary>
+<br>
+ 
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-00f0ff?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/ashutosh-patidar-04073b348)
+[![Email](https://img.shields.io/badge/EMAIL-ff2a6d?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashuptdr4@gmail.com)
+</details>
+ 
+## `>_ CONTRIBUTION MATRIX`
+ 
+<div align="center">
+ 
+![activity](https://github-readme-activity-graph.vercel.app/graph?username=Ashu-213&bg_color=0d0221&color=00f0ff&line=ff2a6d&point=fcee0a&area=true&area_color=ff2a6d&hide_border=true)
+ 
+![snake](https://raw.githubusercontent.com/Ashu-213/Ashu-213/output/snake.svg)
+ 
+![streak](https://nirzak-streak-stats.vercel.app/?user=Ashu-213&hide_border=true&background=0d0221&ring=ff2a6d&fire=fcee0a&currStreakNum=00f0ff&sideNums=00f0ff&currStreakLabel=fcee0a&sideLabels=ff2a6d&dates=9d8ec4)
+ 
+</div>
+ 
+## `>_ LANGUAGE CORE`
+ 
+<div align="center">
+ 
+![languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashu-213&layout=donut-vertical&hide_border=true&bg_color=0d0221&title_color=fcee0a&text_color=00f0ff)
+![stats](https://github-readme-stats.vercel.app/api?username=Ashu-213&include_all_commits=true&show_icons=true&hide_border=true&bg_color=0d0221&title_color=ff2a6d&text_color=00f0ff&icon_color=fcee0a)
+ 
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:ff2a6d,100:00f0ff&height=100&section=footer)
+ 
+</div>
+ 
