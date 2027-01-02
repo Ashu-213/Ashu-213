@@ -1,11 +1,9 @@
 # 💫 About Me:
-Software Engineer passionate about building scalable backend systems, real-time applications, and AI-powered products.
+Hello, I'm Ashutosh, a Computer Science student with a strong interest in Software Engineering, backend development, and distributed systems.
 
-I enjoy taking ideas from architecture to production—designing reliable APIs, distributed systems, and intuitive user experiences. My work spans React, Node.js, Java, Python, MongoDB, Redis, WebRTC, REST APIs, Docker, and cloud platforms, with experience integrating LLMs and computer vision into real-world applications.
+Proficient in Java, Python, JavaScript, React, Node.js, MongoDB, Redis, and Docker, with hands-on experience building scalable applications, real-time systems, and AI-powered solutions.
 
-I've contributed to open source through GSoC's MusicBlocks organization, built production-ready projects ranging from AI interview platforms to real-time video infrastructure, and currently work as a Full-Stack Developer Intern building scalable MERN applications.
-
-Always learning, shipping, and improving through Data Structures & Algorithms, system design, and modern software engineering.
+Open-source contributor at MusicBlocks (SugarLabs), with a keen interest in developing reliable software and solving complex engineering challenges.
 
 
 
